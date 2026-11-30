@@ -57,9 +57,9 @@ I build fast, scalable web apps, from the database schema to the UI, with clean 
 
 ## ✅ Code Review & Recognition
 
-🧩 **XERJ Hub contributor.** My code is featured there as an example project: [hub.xerj.org/contributors/nfluvv](https://hub.xerj.org/contributors/nfluvv)
-🔎 **Independent review** by a team lead with 25 years of experience (Kaspersky). The project was tested hands-on and no functional bugs were found.
-⚡ **Fast response to feedback.** The review flagged hardcoded credentials in CI scripts. I moved them to GitHub Secrets and had CI fully green again **within 1 hour**.
+- 🧩 **XERJ Hub contributor.** My code is featured there as an example project: [hub.xerj.org/contributors/nfluvv](https://hub.xerj.org/contributors/nfluvv)
+- 🔎 **Independent review** by a team lead with 25 years of experience (Kaspersky). The project was tested hands-on and no functional bugs were found.
+- ⚡ **Fast response to feedback.** The review flagged hardcoded credentials in CI scripts. I moved them to GitHub Secrets and had CI fully green again **within 1 hour**.
 
 ---
 
