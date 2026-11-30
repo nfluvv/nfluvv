@@ -44,7 +44,7 @@
 <b>Hi there, I'm Matthew 👋</b><br>
 I build fast, scalable web apps with clean and simple code.
 </p>
-[![XERJ Corpus Hub contributor](https://xerj.org)](https://hub.xerj.org/contributors/nfluvv)
+
 ---
 
 > [!IMPORTANT]
