@@ -27,7 +27,7 @@
 <img width="12" />
 <img src="https://skillicons.dev/icons?i=vercel" height="40" alt="vercel logo" />
 <img width="12" />
-<img src="https://skillicons.dev/icons?i=vite" height="40" alt="telegram logo" />
+<img src="https://skillicons.dev/icons?i=vite" height="40" alt="vite logo" />
 </div>
 
 ###
@@ -42,16 +42,24 @@
 
 <p align="center">
 <b>Hi there, I'm Matthew 👋</b><br>
-I build fast, scalable web apps with clean and simple code.
+I build fast, scalable web apps, from the database schema to the UI, with clean and simple code.
 </p>
 
 ---
 
 > [!IMPORTANT]
-> I am a **production-minded engineer**. I care about code quality, and I use **Feature-Sliced Design (FSD)** in all my projects.
+> I am a **production-minded engineer**. I care about code quality, I use **Feature-Sliced Design (FSD)** in all my projects, and I enforce layer boundaries with ESLint.
 
 > [!NOTE]
-> **Open for freelance work.** I am active in **Telegram Web Apps (TWA)** and **CRM** systems. I also enjoy visual and interface engineering tasks.
+> **Open for freelance work.** I specialize in **Telegram Mini Apps (TMA)** and **CRM** systems: MVPs, admin panels, backends, integrations. A typical TMA with Telegram Stars payments and an admin panel takes me **7–10 days**.
+
+---
+
+## ✅ Code Review & Recognition
+
+- 🧩 **XERJ Hub contributor.** My code is featured there as an example project: [hub.xerj.org/contributors/nfluvv](https://hub.xerj.org/contributors/nfluvv)
+- 🔎 **Independent review** by a team lead with 25 years of experience (Kaspersky). The project was tested hands-on and no functional bugs were found.
+- ⚡ **Fast response to feedback.** The review flagged hardcoded credentials in CI scripts. I moved them to GitHub Secrets and had CI fully green again **within 2 hours**.
 
 ---
 
@@ -62,9 +70,11 @@ I build fast, scalable web apps with clean and simple code.
 
 | Area | Tools |
 | :--- | :--- |
-| **Frontend** | Next.js 16 (App Router), React 19, Tailwind CSS |
+| **Frontend** | Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, shadcn/ui |
 | **Backend & Database** | Prisma ORM, PostgreSQL, Neon or Supabase, Next.js Server Actions |
-| **State & Auth** | Auth.js (NextAuth), React Context, Zustand |
+| **State & Auth** | Auth.js (NextAuth v5), React Context, Zustand |
+| **Platform** | Telegram Mini Apps, Telegram Stars payments |
+| **CI & Deploy** | GitHub Actions (secrets-based), Vercel |
 | **Architecture** | Feature-Sliced Design (FSD) |
 
 </details>
@@ -84,17 +94,17 @@ I build fast, scalable web apps with clean and simple code.
   <tbody>
     <tr>
       <td width="220">🚀 <a href="http://t.me/doceox_bot/Doceox"><b>Ketchup</b></a></td>
-      <td>Open-source Quizlet alternative for students and developers. It has a server-side version of the SuperMemo-2 (SM2) spaced repetition algorithm.</td>
+      <td>Open-source Quizlet alternative for students and developers, right inside Telegram. Server-side SuperMemo-2 (SM2) spaced repetition, progress stats, deck import/export, and Telegram Stars subscriptions.</td>
       <td width="100" align="center"><a href="http://t.me/doceox_bot/Doceox">Launch</a></td>
     </tr>
     <tr>
       <td width="220">🛍 <a href="https://github.com/nfluvv/nxt-shop"><b>Nxt shop</b></a></td>
-      <td>A ready-to-use online TWA store. Built on top of <a href="https://github.com/nfluvv/nxt-v2">nxt-v2</a>.</td>
+      <td>A ready-to-use online TMA store. Built on top of <a href="https://github.com/nfluvv/nxt-v2">nxt-v2</a>.</td>
       <td width="100" align="center"><a href="http://t.me/nxt_v2_bot/nxtemplate">Demo</a></td>
     </tr>
     <tr>
       <td width="220">👾 <a href="https://github.com/nfluvv/nxt-v2"><b>Nxt-v2</b></a></td>
-      <td>Production-ready boilerplate with TWA login, Telegram themes, an admin panel, and more.</td>
+      <td>Production-ready boilerplate: Telegram <code>initData</code> login with cryptographic verification, Stars payments, theme and haptic sync, an admin panel, and a PostgreSQL rate limiter (no Redis).</td>
       <td width="100" align="center"><a href="http://t.me/nxt_v2_bot/nxtemplate">Demo</a></td>
     </tr>
     <tr>
@@ -113,8 +123,9 @@ I build fast, scalable web apps with clean and simple code.
 
 | Platform | Link |
 | :--- | :--- |
-| **GitHub** | [github.com/nfluvv](https://github.com/nfluvv) |
 | **Telegram** | [t.me/nflwv](https://t.me/nflwv) |
+| **GitHub** | [github.com/nfluvv](https://github.com/nfluvv) |
+| **XERJ Hub** | [hub.xerj.org/contributors/nfluvv](https://hub.xerj.org/contributors/nfluvv) |
 
 </div>
 
