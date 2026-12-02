@@ -92,7 +92,7 @@ I build fast, scalable web apps, from the database schema to the UI, with clean 
   </thead>
   <tbody>
     <tr>
-      <td width="220">🚀 <a href="http://t.me/doceox_bot/Doceox"><b>Ketchup</b></a></td>
+      <td width="220">🚀 <a href="https://github.com/nfluvv/ketchup"><b>Ketchup</b></a></td>
       <td>Open-source Quizlet alternative for students and developers, right inside Telegram. Server-side SuperMemo-2 (SM2) spaced repetition, progress stats, deck import/export, and Telegram Stars subscriptions.</td>
       <td width="100" align="center"><a href="http://t.me/doceox_bot/Doceox">Launch</a></td>
     </tr>
