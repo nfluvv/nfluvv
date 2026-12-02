@@ -57,7 +57,7 @@ I build fast, scalable web apps, from the database schema to the UI, with clean 
 
 ## ✅ Code Review & Recognition
 
-- 🧩 **XERJ Hub contributor.** My code is featured there as an example project: [hub.xerj.org/contributors/nfluvv](https://hub.xerj.org/contributors/nfluvv)
+- 🧩 **Selected for XERJ Corpus Hub** My code is featured there as an example project: [hub.xerj.org/contributors/nfluvv](https://hub.xerj.org/contributors/nfluvv)
 - 🔎 **Independent review** by a team lead with ~20 years of experience (Kaspersky). The project was tested hands-on and no functional bugs were found.
   
 ---
