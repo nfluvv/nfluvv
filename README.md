@@ -74,7 +74,8 @@ I build fast, scalable web apps, from the database schema to the UI, with clean 
 | **State & Auth** | Auth.js (NextAuth v5), React Context, Zustand |
 | **Platform** | Telegram Mini Apps, Telegram Stars payments |
 | **CI & Deploy** | GitHub Actions (secrets-based), Vercel |
-| **Architecture** | Feature-Sliced Design (FSD) |
+| **Architecture** | Feature-Sliced Design |
+| **Tests** | Vitest |
 
 </details>
 
